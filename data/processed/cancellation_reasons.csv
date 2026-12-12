@@ -1,0 +1,11 @@
+cancellation_reason,cancelled_cases,sunk_cost_usd,share_of_cancellations
+Patient illness / infection,495,283589.91,0.2593
+No ICU or ward bed available,334,195579.37,0.175
+Emergency case took priority,217,123643.51,0.1137
+Patient not fasting / pre-op instructions,183,104340.48,0.0959
+Patient declined / no-show,158,85363.33,0.0828
+Surgeon unavailable,140,78316.53,0.0733
+Administrative / scheduling error,117,65755.35,0.0613
+Anesthesiologist unavailable,116,66562.8,0.0608
+Equipment issue,86,46199.3,0.045
+Blood products unavailable,63,35514.57,0.033

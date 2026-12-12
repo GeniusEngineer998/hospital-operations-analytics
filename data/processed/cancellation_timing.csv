@@ -1,0 +1,6 @@
+cancellation_timing,cancelled_cases,share_of_cancellations
+1 day before,419,0.2195
+2-7 days before,452,0.2368
+In operating room,139,0.0728
+More than 7 days before,324,0.1697
+"Same day, before OR",575,0.3012

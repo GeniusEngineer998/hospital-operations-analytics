@@ -1,0 +1,32 @@
+department,procedure
+Cardiac Surgery,Coronary artery bypass graft
+Cardiac Surgery,Pacemaker implantation
+Cardiac Surgery,Valve replacement
+ENT Surgery,Septoplasty
+ENT Surgery,Sinus surgery (FESS)
+ENT Surgery,Thyroid lobectomy
+ENT Surgery,Tonsillectomy
+General Surgery,Appendectomy
+General Surgery,Colectomy
+General Surgery,Hernia repair
+General Surgery,Laparoscopic cholecystectomy
+General Surgery,Thyroidectomy
+Gynecology,Cesarean section
+Gynecology,Hysterectomy
+Gynecology,Myomectomy
+Gynecology,Ovarian cystectomy
+Neurosurgery,Craniotomy
+Neurosurgery,Laminectomy
+Neurosurgery,VP shunt insertion
+Ophthalmology,Cataract surgery
+Ophthalmology,Glaucoma surgery
+Ophthalmology,Vitrectomy
+Orthopedic Surgery,ACL reconstruction
+Orthopedic Surgery,Fracture fixation
+Orthopedic Surgery,Spinal decompression
+Orthopedic Surgery,Total hip replacement
+Orthopedic Surgery,Total knee replacement
+Urology,Kidney stone lithotripsy
+Urology,Nephrectomy
+Urology,Prostatectomy
+Urology,TURP

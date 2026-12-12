@@ -1,0 +1,25 @@
+{
+  "name": "Hospital Operations",
+  "dataColors": [
+    "#14406B",
+    "#1B998B",
+    "#F2A541",
+    "#D64545",
+    "#5B8DB8",
+    "#8A94A6"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1A2A3A",
+  "tableAccent": "#14406B",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "fontSize": [
+          {
+            "value": 11
+          }
+        ]
+      }
+    }
+  }
+}

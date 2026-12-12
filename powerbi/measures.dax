@@ -1,0 +1,58 @@
+// Hospital Operations Analytics — DAX measures
+// Paste into Power BI Desktop: Modeling > New measure (one at a time),
+// or use Tabular Editor to add them all at once. Table name: fact_surgeries
+
+Scheduled Surgeries = COUNTROWS ( fact_surgeries )
+
+Completed Surgeries = SUM ( fact_surgeries[is_completed] )
+
+Cancelled Surgeries = SUM ( fact_surgeries[is_cancelled] )
+
+Cancellation Rate =
+DIVIDE ( [Cancelled Surgeries], [Scheduled Surgeries] )
+
+Completion Rate =
+DIVIDE ( [Completed Surgeries], [Scheduled Surgeries] )
+
+Avg Start Delay (min) =
+CALCULATE ( AVERAGE ( fact_surgeries[start_delay_min] ),
+            fact_surgeries[status] = "Completed" )
+
+Duration Ratio =
+DIVIDE (
+    CALCULATE ( AVERAGE ( fact_surgeries[actual_duration_min] ),
+                fact_surgeries[status] = "Completed" ),
+    CALCULATE ( AVERAGE ( fact_surgeries[planned_duration_min] ),
+                fact_surgeries[status] = "Completed" ) )
+
+Complication Rate =
+CALCULATE ( AVERAGE ( fact_surgeries[complication] ),
+            fact_surgeries[status] = "Completed" )
+
+Avg Length of Stay (days) =
+CALCULATE ( AVERAGE ( fact_surgeries[length_of_stay_days] ),
+            fact_surgeries[status] = "Completed" )
+
+Readmission Rate =
+CALCULATE ( AVERAGE ( fact_surgeries[readmission_30d] ),
+            fact_surgeries[status] = "Completed" )
+
+Revenue USD = SUM ( fact_surgeries[revenue_usd] )
+
+Cost USD = SUM ( fact_surgeries[cost_usd] )
+
+Profit USD = SUM ( fact_surgeries[profit_usd] )
+
+Cancellation Sunk Cost USD =
+CALCULATE ( SUM ( fact_surgeries[cost_usd] ),
+            fact_surgeries[status] = "Cancelled" )
+
+OR Occupied Minutes = SUM ( fact_surgeries[occupied_minutes] )
+
+Cancellation Rate MoM (pp) =
+VAR CurrentRate = [Cancellation Rate]
+VAR PrevRate =
+    CALCULATE ( [Cancellation Rate],
+                DATEADD ( dim_date[date], -1, MONTH ) )
+RETURN
+    IF ( NOT ISBLANK ( PrevRate ), CurrentRate - PrevRate )
